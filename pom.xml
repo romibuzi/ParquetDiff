@@ -30,7 +30,7 @@
         <jackson-databind.version>2.23.0</jackson-databind.version>
         <aircompressor.version>2.0.3</aircompressor.version>
         <bouncycastle.version>1.87</bouncycastle.version>
-        <zookeeper.version>3.9.7</zookeeper.version>
+        <zookeeper.version>3.10.0</zookeeper.version>
 
         <slf4j.version>2.0.20</slf4j.version>
         <logback.version>1.6.8</logback.version>
